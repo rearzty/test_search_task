@@ -1,0 +1,8 @@
+fastapi~=0.139.0
+pydantic-settings~=2.14.2
+sqlalchemy~=2.0.51
+alembic~=1.18.5
+asyncpg~=0.31.0
+elasticsearch~=9.4.1
+uvicorn~=0.49.0
+aiohttp~=3.14.1
